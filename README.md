@@ -65,5 +65,5 @@ docker run -d -p 8001:80 -v shorturl_data:/app/data dsandreev620/shorturl-servic
 ## Ссылки:
 
 - GitHub: https://github.com/dsandreev620/my-fastapi-project
-- Docker Hub (todo): 
-- Docker Hub (shorturl): 
+- Docker Hub (todo): https://hub.docker.com/r/dsandreev620/todo-service
+- Docker Hub (shorturl): https://hub.docker.com/r/dsandreev620/shorturl-service
